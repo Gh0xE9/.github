@@ -13,6 +13,7 @@ Hi there👋, this is the Gh0xE9 team. We are committed to providing high-qualit
 ## Partners
 
 - [S1uM4i](https://github.com/S1uM4i) — Strategic partner in cybersecurity research and tool development.
+- [CyclensTech](https://github.com/CyclensTech) — Strategic technology and web3 security partner.
 
 ## Contact
 
