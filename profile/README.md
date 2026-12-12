@@ -10,6 +10,10 @@ Hi there👋, this is the Gh0xE9 team. We are committed to providing high-qualit
 - ErraticVaelor — A next-generation autonomous offensive cybersecurity platform. Not publicly available due to security considerations.
 - IntellEntropy — A non-invasive brain-computer interface project grounded in software theory. Currently seeking collaboration with universities.
 
+## Partners
+
+- [S1uM4i](https://github.com/S1uM4i) — Strategic partner in cybersecurity research and tool development.
+
 ## Contact
 
 - Website: [Gh0xE Official Website](https://gh0xe9.top)
